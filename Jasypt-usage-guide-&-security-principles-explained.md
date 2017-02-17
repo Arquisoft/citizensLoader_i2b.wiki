@@ -41,7 +41,20 @@ The iteration count refers to the number of times that the hash function with wh
 ***
 
 # Jasypt usage
-_TODO...._
+Using Jasypt is very easy. We're going to see the code needed to encrypt and to check a password.
+
+## Encrypting a password
+```
+StrongPasswordEncryptor passwordEncryptor = new StrongPasswordEncryptor();
+String encryptedPassword = passwordEncryptor.encryptPassword(userPassword);
+```
+## Checking a password
+```
+if (passwordEncryptor.checkPassword(inputPassword, encryptedPassword)) {
+  // correct!
+} else {
+  // bad login!
+```
 
 ***
 
